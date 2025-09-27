@@ -13,7 +13,7 @@ public class Greeter {
 
   public String sayHello() {
     ResourceBundle messages = ResourceBundle.getBundle("MessagesBundle", locale);
-    return messages.getString("greeting") + ", " + name;
+    return messages.getString("greeting") + ", **" + name + "**";
   }
 if (args.length < 3) {
     System.out.println("Usage: java Greeter <language> <country> <name>");
