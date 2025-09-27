@@ -13,7 +13,8 @@ public class Greeter {
 
   public String sayHello() {
     ResourceBundle messages = ResourceBundle.getBundle("MessagesBundle", locale);
-    return messages.getString("greeting") + ", " + name.toUpperCase();
+<<<<<<< HEAD
+    return messages.getString("greeting") + ", **" + name.toUpperCase() + "**";
   }
 if (args.length < 3) {
     System.out.println("Usage: java Greeter <language> <country> <name>");
